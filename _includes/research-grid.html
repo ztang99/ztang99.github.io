@@ -1,0 +1,6 @@
+{% assign figures = site.static_files | where_exp: 'file', "file.path contains '/images/research/'" %}
+<div class="grid">
+  {% for work in include.items %}
+    {% include research-card.html item=work %}
+  {% endfor %}
+</div>

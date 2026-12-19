@@ -1,0 +1,18 @@
+<section id="talks">
+  <h2>Talks</h2>
+  {% for talk in site.data.background.talks %}
+    <p>
+      {% if talk.url %}<a href="{{ talk.url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}
+      &middot; {{ talk.venue }}
+      {% if talk.program %}(<a href="{{ talk.program }}">Program overview</a>){% endif %}
+    </p>
+  {% endfor %}
+</section>
+<section id="posters">
+  <h2>Conference posters</h2>
+  {% for poster in site.data.background.posters %}
+    <p><a href="{{ poster.url }}">{{ poster.title }}</a> &middot; ASHG {{ poster.month | slice: 0, 4 }}, board {{ poster.board }}
+      {% if poster.award %}&middot; <a href="{{ poster.award }}">Reviewers’ Choice Award</a>{% endif %}
+    </p>
+  {% endfor %}
+</section>

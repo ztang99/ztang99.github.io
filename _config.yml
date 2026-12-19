@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Homepage"
+title                    : "Zitian Tang"
 title_separator          : "-"
 name                     : &name "Zitian Tang"
 description              : &description "Ph.D. in Biomedical Informatics and Data Science"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -22,11 +22,11 @@ repository               : "ztang99/ztang99.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "headshot.png"
   name             : 
 #  pronouns         : # example: "she/her"  
   bio              : "Craft enthusiast who crochets, draws, sculpts, and folds paper into art."
-  location         : "St. Louis, MO"
+  location         : "Pleasanton, CA"
 #  employer         : "Washington University School of Medicine"
 #  uri              : # URL
   email            : "zitian.tang325@gmail.com" 

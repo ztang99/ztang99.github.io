@@ -1,0 +1,26 @@
+---
+layout: profile
+permalink: /
+title: Computational genomics
+redirect_from:
+  - /about/
+  - /about.html
+---
+<div class="intro">
+  <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Zitian Tang" width="200" height="200">
+  <div>
+    <h1>Zitian Tang<span>.</span></h1>
+    <p>I build tools to find genetic variants and measure how reliably we can detect them. Away from the computer, I make flowers from yarn and stars from paper.</p>
+    {% include contact-links.html %}
+  </div>
+</div>
+<section id="news">
+  <h2>News</h2>
+  {% include news.html %}
+</section>
+<section id="hobbies">
+  <h2>Hobbies</h2>
+  <p>Hand crafting &middot; A few things from my worktable.</p>
+  {% include craft-gallery.html highlights=true %}
+  <a class="button" href="{{ '/hobbies/' | relative_url }}">See all hand crafting &rarr;</a>
+</section>

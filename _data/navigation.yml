@@ -4,27 +4,12 @@
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
 #
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
-
 main:
+  - title: "Publications"
+    url: /publications/
   - title: "Projects"
-    url: /#portfolio
-    
-  - title: "Blogs"
-    url: /posts/
-  
-  - title: "Publications / Talks"
-    url: /#publications-talks
-    
-  - title: "Education"
-    url: /#education
-    
-  - title: "Work Experience"
-    url: /#work-experience
-    
-  - title: "Awards"
-    url: /#awards
-    
-  - title: "Resume"
-    url: /files/CV_Baseline_reformatted.pdf
+    url: /projects/
+  - title: "Hobbies"
+    url: /hobbies/
+  - title: "CV"
+    url: /resume/

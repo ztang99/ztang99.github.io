@@ -1,0 +1,21 @@
+{% assign photos = site.static_files | where_exp: 'file', "file.path contains '/images/hobbies/hand-crafting/'" %}
+{% assign formats = '.jpg,.jpeg,.png,.webp' | split: ',' %}
+<div class="gallery">
+  {% assign selection = photos %}
+  {% if include.highlights %}{% assign selection = site.data.crafts.highlights %}{% endif %}
+  {% for entry in selection %}
+    {% assign photo = entry %}
+    {% if include.highlights %}
+      {% assign photo = photos | where: 'basename', entry | first %}
+    {% endif %}
+    {% assign ext = photo.extname | downcase %}
+    {% unless formats contains ext %}{% continue %}{% endunless %}
+    {% assign caption = site.data.crafts.captions[photo.basename] %}
+    <figure>
+      <a href="{{ photo.path | relative_url }}">
+        <img loading="lazy" src="{{ photo.path | relative_url }}" alt="{{ caption | default: photo.basename | escape }}">
+      </a>
+      {% if caption %}<figcaption>{{ caption | escape }}</figcaption>{% endif %}
+    </figure>
+  {% endfor %}
+</div>

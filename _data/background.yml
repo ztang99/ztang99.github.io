@@ -1,0 +1,120 @@
+# Use YYYY-MM for both CV dates and News. Omit end for current roles.
+work:
+  - role: Senior Bioinformatics Scientist
+    highlight_start: true
+    start: "2026-10"
+    organization: Roche Sequencing Solutions
+  - role: Computational Sciences and Informatics Intern
+    highlight_end: true
+    start: "2026-05"
+    end: "2026-07"
+    kind: internship
+    organization: Roche
+  - role: Graduate Research Assistant
+    start: "2023-05"
+    end: "2026-08"
+    kind: assistant
+    organization: Washington University School of Medicine
+    labs: Sheng Chih Jin
+  - role: First-year Ph.D. rotations
+    start: "2022-08"
+    end: "2023-05"
+    kind: rotation
+    organization: Washington University School of Medicine
+  - role: Engineering Intern
+    highlight_end: true
+    start: "2022-01"
+    end: "2022-06"
+    kind: internship
+    organization: Motus Nova
+  - role: Undergraduate Research Assistant
+    start: "2019-01"
+    end: "2022-06"
+    kind: assistant
+    organization: Georgia Tech
+    labs: May Dongmei Wang, YongTae Kim and Stanislav Emelianov
+  - role: Research & Development Intern
+    highlight_end: true
+    start: "2020-05"
+    end: "2021-01"
+    kind: internship
+    organization: Huahui Health
+  - role: Teaching Assistant, College of Computing
+    start: "2018-11"
+    end: "2020-04"
+    kind: assistant
+    organization: Georgia Institute of Technology
+volunteering:
+  - role: Clinical Volunteer
+    organization: Beijing Children Hospital Group Co., Ltd.
+    start: "2018-04"
+    end: "2018-07"
+  - role: Biomedical Engineering Lab Assistant
+    organization: Beihang University
+    kind: assistant
+    start: "2016-11"
+    end: "2018-06"
+  - role: Natural Science Club Plantae Team Leader
+    organization: The Affiliated High School of Peking University
+    start: "2013-09"
+    end: "2016-10"
+student_projects:
+  - title: Stroke Probability Prediction
+    start: "2021-01"
+    end: "2021-05"
+  - title: Falling Alert for Parkinson’s Disease Patients
+    start: "2019-08"
+    end: "2019-12"
+patents:
+  - title: Allergy-free Mask
+    number: CN207075608U
+    month: "2018-03"
+    url: https://patents.google.com/patent/CN207075608U/en
+education:
+  - role: Ph.D. in Biomedical Informatics and Data Science
+    highlight_end: true
+    start: "2022-08"
+    end: "2026-08"
+    organization: Washington University School of Medicine
+    detail: "Dissertation: Scalable and Accurate Computational Frameworks for Complex Genetic Variants: From Repeat Expansion Discovery to Somatic Mosaicism Benchmarking"
+  - role: B.S. in Biomedical Engineering
+    highlight_end: true
+    start: "2018-08"
+    end: "2021-12"
+    organization: Georgia Institute of Technology
+    detail: Minor in Computer Science (AI track)
+milestones:
+  - month: "2017-07"
+    text: '<span aria-hidden="true">🐾</span> I spent the summer at Cornell studying [Conservation Medicine: A Veterinary Perspective (VETCS 1200)](https://classes.cornell.edu/browse/roster/SU17/class/VETCS/1200).'
+  - month: "2023-01"
+    text: '<span aria-hidden="true">🌟</span> I became a **Precision Medicine Pathway Fellow** at Washington University.'
+posters:
+  - month: "2025-10"
+    highlight: true
+    board: 9237F
+    title: Repeat expansions in RFC1, BEAN1 and STARD7 contribute to idiopathic peripheral neuropathy
+    url: https://www.ashg.org/wp-content/uploads/2025/10/2025-Poster-Abstracts.pdf#page=1269
+    award: https://scjin.github.io/news.html
+  - month: "2024-11"
+    board: 5186T
+    title: Whole-genome identification of short tandem repeats underlying idiopathic peripheral neuropathy using short-read and long-read sequencing
+    url: https://www.ashg.org/wp-content/uploads/2024/10/ASHG2024-PosterAbstracts.pdf#page=1343
+skills:
+  - "Programming and visualization: Python, R, SQL, Bash, PyTorch, scikit-learn, Bioconductor, Shiny and Tableau"
+  - "Workflows and computing: Nextflow, Snakemake, WDL, Cromwell, Docker, Singularity, Linux, HPC, AWS and Google Cloud"
+  - "Genomics: short- and long-read sequencing, variant calling and benchmarking, RNA-seq, statistical genetics and quality control"
+talks:
+  - title: "Short tandem repeat expansions in idiopathic peripheral neuropathy"
+    venue: Hope Center Monday Noon Seminar · Nov 10, 2025
+    url: https://hopecenter.wustl.edu/education/monday-noon-seminars/archives/#:~:text=Zitian%20Tang
+  - title: Genetics Work-in-Progress Talk
+    venue: WashU Genetics · Apr 16, 2025
+    url: https://genetics.wustl.edu/events/event/genetics-wip-talk-8/
+  - title: Program Showcase for Immersion
+    venue: Washington University School of Medicine · Aug 2024
+    program: https://dbbs.wustl.edu/about/immersion-program/
+awards:
+  - Precision Medicine Pathway Fellow, Washington University · 2023–2025
+  - McKusick Short Course Travel Award, The Jackson Laboratory · 2023
+  - Outstanding Academic Achievements Award nominee, Georgia Tech · 2021
+  - Faculty Honors and Dean’s List, Georgia Tech · 2018–2021

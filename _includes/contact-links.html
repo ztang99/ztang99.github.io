@@ -1,0 +1,8 @@
+<div class="links">
+  <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+  <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+  <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+  <a href="{{ site.author.orcid }}">ORCID</a>
+  {% if page.url == '/' %}<a href="{{ '/resume/' | relative_url }}">Full CV</a>{% endif %}
+</div>

@@ -1,0 +1,90 @@
+# Use YYYY-MM for the publication month shown in News.
+papers:
+  - id: hapmap
+    highlight: true
+    month: "2026-11"
+    title: A pangenomic method for establishing a synthetic somatic variant resource in HapMap mixtures
+    authors: Kong N, Tang Z, et al.
+    role: Co-first author
+    journal: Cell Genomics
+    year: 2026
+    doi: 10.1016/j.xgen.2026.101358
+    code: https://github.com/ztang99/Graph-Based-Benchmark
+    resource: https://github.com/jinlab-washu/HapMap-BenchmarkSet-Manuscript
+  - id: rfc1
+    highlight: true
+    month: "2026-04"
+    title: Homozygous RFC1 AAGGG Repeat Expansions Are Common in Idiopathic Peripheral Neuropathy
+    authors: Tang Z, Ovunc SS, et al.
+    role: Co-first author
+    journal: Annals of Neurology
+    year: 2026
+    doi: 10.1002/ana.78226
+    code: https://github.com/ztang99/STR-detection-genotyping
+  - id: pn_review
+    highlight: true
+    month: "2025-03"
+    type: Review
+    title: "Unleashing the Power of Multiomics: Unraveling the Molecular Landscape of Peripheral Neuropathy"
+    authors: Choi J, Tang Z, et al.
+    role: Co-first author
+    journal: Annals of Clinical and Translational Neurology
+    year: 2025
+    doi: 10.1002/acn3.70019
+  - id: smaht-benchmark
+    month: "2026-10"
+    title: Comprehensive benchmarking of somatic mutation detection by the SMaHT Network
+    authors: Somatic Mosaicism across Human Tissues Network
+    role: Consortium member
+    journal: Cell
+    year: 2026
+    doi: 10.1016/j.cell.2026.09.037
+  - id: pangenome
+    month: "2026-11"
+    title: Leveraging human pangenome for improved somatic variant detection
+    authors: Fu Q, Xin Z, Miao B, Zhang W, Kong N, Tang Z, et al.
+    journal: Cell Genomics
+    year: 2026
+    doi: 10.1016/j.xgen.2026.101419
+  - id: rfc1-cohort
+    month: "2026-07"
+    title: Bi- and Mono-Allelic RFC1 Expansion in a North American Cohort With Idiopathic Axonal Neuropathy
+    authors: Stino AM, Muthukumar L, Reynolds EL, Todd P, Ovunc S, Jin SC, Tang Z, et al.
+    journal: Annals of Clinical and Translational Neurology
+    year: 2026
+    doi: 10.1002/acn3.70462
+  - id: smaht
+    month: "2025-07"
+    title: The Somatic Mosaicism across Human Tissues Network
+    authors: Coorens THH, et al.
+    role: Consortium member
+    journal: Nature
+    year: 2025
+    doi: 10.1038/s41586-025-09096-7
+projects:
+  - id: bulk-rna
+    alt: Volcano plot of differential gene expression
+    title: Bulk RNA-seq analysis
+    code: https://github.com/ztang99/bioinformatics_projects/blob/main/bulk_rnaseq_analysis/bulk_RNAseq_analysis_minimal.Rmd
+    blog: https://htmlpreview.github.io/?https://raw.githubusercontent.com/ztang99/bioinformatics_projects/main/bulk_rnaseq_analysis/bulk_RNAseq_analysis_minimal.html
+  - id: single-cell
+    alt: UMAP of peripheral blood cells labeled by cell type
+    title: Single-cell RNA-seq analysis
+    code: https://github.com/ztang99/bioinformatics_projects/blob/main/single_cell_rnaseq_analysis/pbmc3k_analysis_updated.Rmd
+    blog: https://htmlpreview.github.io/?https://raw.githubusercontent.com/ztang99/bioinformatics_projects/refs/heads/main/single_cell_rnaseq_analysis/pbmc3k_analysis_updated.html
+  - id: glioblastoma
+    alt: Illustrative histology of glioblastoma tissue
+    image_author: KGH
+    image_source: https://commons.wikimedia.org/wiki/File:Glioblastoma_(1).jpg
+    license: "3.0"
+    title: Glioblastoma phase classification with graph neural networks
+    credit: Adapted from KP-GNN
+    code: https://github.com/JiaruiFeng/KP-GNN
+  - id: mri
+    alt: Illustrative axial FLAIR brain MRI
+    image_author: 511KeV
+    image_source: https://commons.wikimedia.org/wiki/File:Mri_Brain_Flair_Axial_(14).jpg
+    license: "4.0"
+    title: MRI biomarker discovery with graph attention networks
+    credit: Adapted from nnU-Net
+    code: https://github.com/ztang99/nnUNet_neuroimaging

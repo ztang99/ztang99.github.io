@@ -1,0 +1,1 @@
+<small>{{ include.item.start | append: '-01' | date: '%b %Y' }} – {% if include.item.end %}{{ include.item.end | append: '-01' | date: '%b %Y' }}{% else %}present{% endif %}</small>

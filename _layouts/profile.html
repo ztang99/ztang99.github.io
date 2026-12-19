@@ -1,0 +1,25 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | {{ site.name }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.name }}<span>.</span></a>
+    <nav>
+      {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer>{{ site.name }} &middot; <a href="#">Back to top &uarr;</a></footer>
+</body>
+</html>

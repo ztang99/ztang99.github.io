@@ -1,0 +1,36 @@
+<section id="work-experience">
+  <h2>Experience</h2>
+  {% assign experience = site.data.background.work | concat: site.data.background.volunteering %}
+  {% for job in experience %}
+    {% if forloop.index0 == site.data.background.work.size %}<h3>Volunteering</h3>{% endif %}
+    <div class="entry {{ job.kind }}">
+      <div><strong>{{ job.role | escape }}</strong> &middot; {{ job.organization | escape }}{% if job.labs %} ({{ job.labs }}){% endif %}</div>
+      {% include date-range.html item=job %}
+    </div>
+  {% endfor %}
+</section>
+<section>
+  <h2>Georgia Tech projects</h2>
+  {% for project in site.data.background.student_projects %}
+    <div class="entry"><strong>{{ project.title }}</strong>{% include date-range.html item=project %}</div>
+  {% endfor %}
+</section>
+<section>
+  <h2>Patents</h2>
+  {% for patent in site.data.background.patents %}
+    <div class="entry">
+      <a href="{{ patent.url }}">{{ patent.title }} · {{ patent.number }}</a>
+      <small>{{ patent.month | append: '-01' | date: '%b %Y' }}</small>
+    </div>
+  {% endfor %}
+</section>
+<section id="education">
+  <h2>Education</h2>
+  {% for degree in site.data.background.education %}
+    <div class="entry">
+      <div><strong>{{ degree.role }}</strong><br>{{ degree.organization }}</div>
+      {% include date-range.html item=degree %}
+      <p>{{ degree.detail }}</p>
+    </div>
+  {% endfor %}
+</section>

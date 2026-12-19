@@ -1,0 +1,27 @@
+{% assign item = include.item %}
+{% assign destination = item.blog | default: item.code %}
+{% if item.doi %}
+  {% assign destination = item.doi | prepend: 'https://doi.org/' %}
+{% endif %}
+{% assign image = figures | where: 'basename', item.id | first %}
+<article>
+  <a class="work" href="{{ destination }}">
+    {% if image %}
+      <img src="{{ image.path | relative_url }}" loading="lazy" alt="{{ item.alt | escape }}">
+    {% endif %}
+    {% if item.journal %}<small>{% if item.type %}{{ item.type }} &middot; {% endif %}{{ item.journal }} &middot; {{ item.year }}</small>{% endif %}
+    <h3>{{ item.title }} <span>&nearr;</span></h3>
+  </a>
+  {% if item.credit %}<p>{{ item.credit }}</p>{% endif %}
+  {% if image and item.image_source %}
+    <small>Illustration: <a href="{{ item.image_source }}">{{ item.image_author }}</a>
+      &middot; <a href="https://creativecommons.org/licenses/by-sa/{{ item.license }}/">CC BY-SA {{ item.license }}</a></small>
+  {% endif %}
+  {% if item.code %}
+    <div class="links">
+      <a class="button" href="{{ item.code }}">Code</a>
+      {% if item.resource %}<a href="{{ item.resource }}">Benchmark data</a>{% endif %}
+      {% if item.blog %}<a href="{{ item.blog }}">Read walkthrough</a>{% endif %}
+    </div>
+  {% endif %}
+</article>

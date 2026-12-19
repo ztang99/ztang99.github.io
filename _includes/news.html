@@ -1,0 +1,67 @@
+{% assign current = site.time | date: '%Y-%m' %}
+{% assign timeline = '' | split: ',' %}
+{% assign bg = site.data.background %}
+{% assign events = site.data.research.papers | concat: bg.milestones | concat: bg.work | concat: bg.education | concat: bg.posters | concat: bg.patents | concat: bg.student_projects %}
+{% comment %}Prefix each announcement with YYYY-MM so starts and ends sort independently.{% endcomment %}
+{% for event in events %}
+  {% assign month = event.month | default: event.start %}
+  {% if bg.student_projects contains event %}{% assign month = event.end %}{% endif %}
+  {% if month and month <= current %}
+    {% capture announcement %}{{ month }}
+      {% if event.doi %}
+        <span aria-hidden="true">📖</span>
+        Our paper <a href="https://doi.org/{{ event.doi }}">{% if event.highlight %}<strong>{{ event.title }}</strong>{% else %}{{ event.title }}{% endif %}</a> appeared in <em>{{ event.journal }}</em>.
+      {% elsif event.text %}
+        {{ event.text | markdownify }}
+      {% elsif event.board %}
+        <span aria-hidden="true">{% if event.award %}🏆{% else %}🎤{% endif %}</span>
+        I presented <a href="{{ event.url }}">{{ event.title }}</a> at ASHG (board {{ event.board }}){% if event.award %} and received a <a href="{{ event.award }}">{% if event.highlight %}<strong>Reviewers’ Choice Award</strong>{% else %}Reviewers’ Choice Award{% endif %}</a>{% endif %}.
+      {% elsif bg.patents contains event %}
+        <span aria-hidden="true">💡</span>
+        My patent for the <a href="{{ event.url }}">{{ event.title }}</a> was granted in China.
+      {% elsif bg.student_projects contains event %}
+        <span aria-hidden="true">🛠️</span>
+        I completed my Georgia Tech project, <em>{{ event.title }}</em>.
+      {% elsif bg.education contains event %}
+        <span aria-hidden="true">📚</span>
+        I began my {{ event.role }} at {{ event.organization }}.
+      {% elsif event.kind == 'rotation' %}
+        <span aria-hidden="true">🔬</span>
+        I began my first-year lab rotations at {{ event.organization }}.
+      {% else %}
+        <span aria-hidden="true">🌱</span>
+        I started a new role at {{ event.organization }}: {% if event.highlight_start %}<strong>{{ event.role | escape }}</strong>{% else %}{{ event.role | escape }}{% endif %}.
+      {% endif %}
+    {% endcapture %}
+    {% assign timeline = timeline | push: announcement %}
+  {% endif %}
+  {% if bg.student_projects contains event %}{% continue %}{% endif %}
+  {% if event.end and event.end <= current %}
+    {% capture announcement %}{{ event.end }}
+      {% if bg.education contains event %}
+        <span aria-hidden="true">🎓</span>
+        I earned my {% if event.highlight_end %}<strong>{{ event.role }}</strong>{% else %}{{ event.role }}{% endif %} from {{ event.organization }}!
+      {% elsif event.kind == 'internship' %}
+        <span aria-hidden="true">🎉</span>
+        I wrapped up my {% if event.highlight_end %}<strong>internship at {{ event.organization }}</strong>{% else %}internship at {{ event.organization }}{% endif %}.
+      {% elsif event.kind == 'rotation' %}
+        <span aria-hidden="true">🧬</span>
+        I completed my first-year lab rotations at {{ event.organization }}.
+      {% else %}
+        <span aria-hidden="true">✨</span>
+        I finished my {{ event.role | escape }} role at {{ event.organization }}.
+      {% endif %}
+    {% endcapture %}
+    {% assign timeline = timeline | push: announcement %}
+  {% endif %}
+{% endfor %}
+{% assign timeline = timeline | sort | reverse %}
+{% for announcement in timeline %}
+  {% if forloop.index == 6 %}<details><summary>Earlier news</summary>{% endif %}
+  {% assign month = announcement | slice: 0, 7 %}
+  <div class="milestone">
+    <time datetime="{{ month }}">{{ month | append: '-01' | date: '%b %Y' }}</time>
+    <div>{{ announcement | remove_first: month }}</div>
+  </div>
+{% endfor %}
+{% if timeline.size > 5 %}</details>{% endif %}
