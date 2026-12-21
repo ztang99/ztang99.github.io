@@ -11,15 +11,27 @@ layout: null
   <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
 </head>
 <body>
+  <aside class="profile">
+    <div>
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="" width="240" height="240">
+        Zitian <em>Tang</em>
+      </a>
+      <p>I build tools to find genetic variants and measure how reliably we can detect them. Away from the computer, I make flowers from yarn and stars from paper.</p>
+      {% include contact-links.html sidebar=true %}
+    </div>
+  </aside>
+  <div class="content">
   <header>
-    <a class="brand" href="{{ '/' | relative_url }}">{{ site.name }}<span>.</span></a>
     <nav>
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
       {% for link in site.data.navigation.main %}
-        <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
+        <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
       {% endfor %}
     </nav>
   </header>
   <main>{{ content }}</main>
   <footer>{{ site.name }} &middot; <a href="#">Back to top &uarr;</a></footer>
+  </div>
 </body>
 </html>

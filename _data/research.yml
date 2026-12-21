@@ -53,6 +53,14 @@ papers:
     journal: Annals of Clinical and Translational Neurology
     year: 2026
     doi: 10.1002/acn3.70462
+  - id: pain
+    month: "2026-02"
+    title: Machine Learning Approach to Predict Pain Outcomes following Primary and Secondary Targeted Muscle Reinnervation in Amputees
+    authors: Raasveld FV, et al. (including Tang Z).
+    journal: Plastic and Reconstructive Surgery
+    year: 2026
+    type: Online first
+    doi: 10.1097/PRS.0000000000012869
   - id: smaht
     month: "2025-07"
     title: The Somatic Mosaicism across Human Tissues Network

@@ -30,7 +30,7 @@
         I began my first-year lab rotations at {{ event.organization }}.
       {% else %}
         <span aria-hidden="true">🌱</span>
-        I started a new role at {{ event.organization }}: {% if event.highlight_start %}<strong>{{ event.role | escape }}</strong>{% else %}{{ event.role | escape }}{% endif %}.
+        I started a new role as {% if event.highlight_start %}<strong>{{ event.role | escape }}</strong>{% else %}{{ event.role | escape }}{% endif %} at {{ event.organization }}{% assign last_char = event.organization | slice: -1 %}{% unless last_char == "." %}.{% endunless %}
       {% endif %}
     {% endcapture %}
     {% assign timeline = timeline | push: announcement %}
@@ -43,7 +43,7 @@
         I earned my {% if event.highlight_end %}<strong>{{ event.role }}</strong>{% else %}{{ event.role }}{% endif %} from {{ event.organization }}!
       {% elsif event.kind == 'internship' %}
         <span aria-hidden="true">🎉</span>
-        I wrapped up my {% if event.highlight_end %}<strong>internship at {{ event.organization }}</strong>{% else %}internship at {{ event.organization }}{% endif %}.
+        I wrapped up my {% if event.highlight_end %}<strong>internship at {{ event.organization }}</strong>{% else %}internship at {{ event.organization }}{% endif %}{% assign last_char = event.organization | slice: -1 %}{% unless last_char == "." %}.{% endunless %}
       {% elsif event.kind == 'rotation' %}
         <span aria-hidden="true">🧬</span>
         I completed my first-year lab rotations at {{ event.organization }}.

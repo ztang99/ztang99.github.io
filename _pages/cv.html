@@ -1,28 +1,19 @@
 ---
 layout: profile
-title: Curriculum vitae
+title: Achievements
 permalink: /resume/
 redirect_from:
   - /cv-json/
   - /resume-json/
 ---
 <div class="cv">
-  <button class="button" onclick="window.print()">Print / Save as PDF</button>
-  <h1>{{ site.name }}, Ph.D.</h1>
-  {% include contact-links.html %}
+  <h1>Achievements</h1>
+  <p><a href="{{ site.cv_pdf | relative_url }}">View, save or print my full CV (PDF)</a></p>
   {% include background.html %}
   <section>
     <h2>Technical skills</h2>
     {% for skill in site.data.background.skills %}<p>{{ skill }}</p>{% endfor %}
   </section>
-  <section>
-    <h2>Publications</h2>
-    {% for paper in site.data.research.papers %}
-      <p>{{ paper.authors }} <a href="https://doi.org/{{ paper.doi }}">{{ paper.title }}</a>.
-      <em>{{ paper.journal }}</em> ({{ paper.year }}). {% if paper.role %}{{ paper.role }}.{% endif %}</p>
-    {% endfor %}
-  </section>
-  {% include talks.html %}
   <section>
     <h2>Awards</h2>
     {% for award in site.data.background.awards %}<p>{{ award }}</p>{% endfor %}

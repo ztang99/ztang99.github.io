@@ -3,13 +3,13 @@ work:
   - role: Senior Bioinformatics Scientist
     highlight_start: true
     start: "2026-10"
-    organization: Roche Sequencing Solutions
+    organization: Roche Sequencing Solutions, Inc.
   - role: Computational Sciences and Informatics Intern
     highlight_end: true
     start: "2026-05"
     end: "2026-07"
     kind: internship
-    organization: Roche
+    organization: Roche Sequencing Solutions, Inc.
   - role: Graduate Research Assistant
     start: "2023-05"
     end: "2026-08"

@@ -10,6 +10,7 @@
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
 title                    : "Zitian Tang"
+cv_pdf                   : "/files/CV_Baseline_reformatted.pdf"
 title_separator          : "-"
 name                     : &name "Zitian Tang"
 description              : &description "Ph.D. in Biomedical Informatics and Data Science"   # Update this with a general description of your site, this is the default if not overridden by a page
